@@ -1,0 +1,7 @@
+DULCE AROMA NATURAL — sitio web corregido
+
+Mayúsculas y minúsculas revisadas: Inicio, Nuestra historia, Productos, Videos, Experiencias, Preguntas frecuentes y Contacto.
+La historia indica correctamente que AROMA representa a Alexander y NATURAL a Noemí.
+Incluye 20 productos, 20 preguntas frecuentes y los videos enviados.
+Para publicar: extrae el ZIP y arrastra la carpeta del sitio o su contenido al despliegue manual de Netlify.
+Los precios son referenciales; confirma los valores antes de publicarlos.

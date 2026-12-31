@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DULCE AROMA NATURAL: una experiencia para compartir en Cayambe, Ecuador.">
+<title>DULCE AROMA NATURAL | Cafetería</title>
+<style>
+:root{--coffee:#45251b;--cream:#fbf7ef;--green:#65764c;--gold:#c99a45;--ink:#30251f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#fffdf9ed;border-bottom:1px solid #e8ddce}
+.nav{max-width:1180px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--coffee);font:bold 16px Georgia;line-height:1.1}
+.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.brand small{display:block;color:var(--green);font: bold 10px Arial;letter-spacing:3px;margin-top:4px}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{font-size:13px;font-weight:bold;color:#59483d;text-decoration:none}nav a:hover{color:var(--green)}
+.menu{display:none;background:var(--coffee);color:white;border:0;padding:9px 12px;border-radius:8px}
+.wrap{max-width:1150px;margin:auto}section{padding:70px 22px}h1,h2,h3{font-family:Georgia,serif;color:var(--coffee);line-height:1.15}
+.eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--green);font-weight:bold}
+.hero{max-width:1150px;margin:auto;min-height:510px;padding:55px 24px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+h1{font-size:clamp(40px,6vw,68px);margin:12px 0}h1 span{display:block;color:var(--green)}.hero p{font-size:18px;color:#76665a;max-width:570px}
+.hero img{width:min(100%,440px);justify-self:center;border-radius:50%;filter:drop-shadow(0 16px 24px #4c2d2022)}
+.btn{display:inline-block;background:var(--coffee);color:white;padding:12px 20px;border-radius:25px;font-weight:bold;margin:8px 8px 0 0;text-decoration:none}.btn.green{background:var(--green)}
+.heading{text-align:center;max-width:760px;margin:0 auto 32px}.heading h2{font-size:clamp(30px,4vw,43px);margin:8px 0}.heading p{color:#75665b}
+.story{background:#f1e8dc}.storygrid{display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center}
+.storybox,.meaning{padding:30px;border-radius:18px;background:#fffaf3}.meaning{background:var(--coffee);color:#fff2df;text-align:center}.meaning h3{color:#f0cb82}.meaning strong{display:block;font:26px Georgia;color:#f0cb82}
+.filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filters button{border:1px solid #d7c7b3;background:white;border-radius:20px;padding:8px 14px;cursor:pointer;color:var(--coffee)}.filters button.active{background:var(--coffee);color:white}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{background:white;border:1px solid #eee2d4;border-radius:15px;overflow:hidden}.emoji{height:110px;display:grid;place-items:center;font-size:45px;background:linear-gradient(135deg,#ead8c1,#f8f0e5)}.pbody{padding:14px}.pbody small{font-size:10px;letter-spacing:2px;color:var(--green);text-transform:uppercase;font-weight:bold}.product h3{font-size:18px;margin:5px 0}.product p{font-size:13px;color:#75665b;margin:0 0 10px}.product b{color:var(--green);font-size:17px}
+.videos{background:#2d1a14;color:white}.videos .heading h2{color:white}.videos .heading p{color:#e4d4c6}.videogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.video{background:#43281e;padding:10px;border-radius:14px;border:1px solid #704c39}.video video{width:100%;max-height:390px;aspect-ratio:9/16;object-fit:contain;background:#160d09;border-radius:9px}.video p{color:#f0d7b3;font-weight:bold;margin:7px 4px}
+.features{background:#f1e8dc}.featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:#fffaf3;border-radius:15px;padding:22px}.feature h3{margin:7px 0}.feature p{margin:0;color:#75665b;font-size:14px}
+.faq{max-width:900px;margin:auto;display:grid;gap:10px}details{background:white;border:1px solid #e7dbcd;border-radius:11px;padding:14px 18px}summary{cursor:pointer;color:var(--coffee);font-weight:bold}details p{color:#75665b;margin:8px 0 0}
+.contact{background:#eee2d0}.contactbox{max-width:850px;margin:auto;background:#fffaf3;border-radius:18px;padding:28px;text-align:center}.socials{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}.socials a{background:var(--coffee);color:white;border-radius:20px;padding:9px 15px;font-size:13px;text-decoration:none}
+footer{background:#24140f;color:#e8d8c8;text-align:center;padding:25px}footer strong{color:#e8c37b}
+@media(max-width:900px){.hero,.storygrid{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.products{grid-template-columns:repeat(2,1fr)}.videogrid{grid-template-columns:repeat(2,1fr)}.featuregrid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fffdf9;padding:18px;flex-direction:column}nav.open{display:flex}.hero{padding:42px 18px;min-height:auto}section{padding:52px 16px}.products{gap:10px}.pbody{padding:10px}.product h3{font-size:16px}.videogrid{grid-template-columns:1fr 1fr}.featuregrid{grid-template-columns:1fr}}
+
+.purpose{background:#fffaf3}.purposegrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.purposecard{padding:26px;border-radius:16px;background:#f1e8dc;border-left:4px solid var(--gold)}
+.purposecard h3{font-size:24px;margin:8px 0}.purposecard p{color:#6e5e52;margin-bottom:0}
+.valuesgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.value{background:white;border:1px solid #eee2d4;border-radius:14px;padding:19px;text-align:center}
+.value .symbol{font-size:30px}.value h3{font-size:18px;margin:7px 0}.value p{font-size:13px;color:#75665b;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{padding:22px;background:#f1e8dc;border-radius:15px}.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coffee);color:white}
+.step h3{font-size:19px;margin:12px 0 6px}.step p{font-size:14px;color:#75665b;margin:0}
+.quote{background:var(--coffee);color:#fff1dc;text-align:center;padding:48px 22px}
+.quote blockquote{max-width:820px;margin:10px auto;font:italic clamp(22px,3vw,32px)/1.45 Georgia}
+.quote p{color:#e2c8a9}
+@media(max-width:760px){.purposegrid{grid-template-columns:1fr}.valuesgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}}
+</style></head><body>
+<header><div class="nav"><a class="brand" href="#inicio"><img src="assets/logo-dulce-aroma-natural.png" alt="Logotipo de DULCE AROMA NATURAL"><span>DULCE AROMA<small>NATURAL · CAYAMBE</small></span></a><button class="menu" id="menuBtn">☰</button>
+<nav id="nav"><a href="#inicio">Inicio</a><a href="#historia">Nuestra historia</a><a href="#productos">Productos</a><a href="#videos">Videos</a><a href="#experiencias">Experiencias</a><a href="#mision-vision">Misión y visión</a><a href="#valores">Valores</a><a href="#compromiso">Compromiso</a><a href="#faq">Preguntas frecuentes</a><a href="#contacto">Contacto</a></nav></div></header>
+<main>
+<section class="hero" id="inicio"><div><div class="eyebrow">Una experiencia para compartir</div><h1>DULCE AROMA <span>NATURAL</span></h1><p>Más que café, ofrecemos experiencias que conectan personas y crean recuerdos. Descubre un espacio acogedor y sabores preparados con dedicación.</p><a class="btn" href="#productos">Conoce nuestros productos</a><a class="btn green" href="#videos">Mira nuestros videos</a></div><img src="assets/logo-dulce-aroma-natural.png" alt="Logo de DULCE AROMA NATURAL en Cayambe"></section>
+<section class="story" id="historia"><div class="wrap storygrid"><div><div class="eyebrow">Dos esencias, una historia</div><h2>Nuestra historia</h2><div class="storybox">
+<p>Hay sueños que nacen en el corazón y que, con el tiempo, encuentran la manera de convertirse en realidad. DULCE AROMA NATURAL es uno de esos sueños: una historia que comenzó con dos nombres, dos esencias y una ilusión que encontró en una cafetería la forma de expresarse.</p>
+<p><b>AROMA representa a Alexander y NATURAL simboliza a Noemí.</b> Dos esencias que se unieron para dar vida a un proyecto lleno de ilusión, dedicación y esperanza.</p>
+<p>Detrás de cada taza existe una historia; detrás de cada rincón, un propósito, y detrás de cada detalle, el deseo de construir algo que permanezca en el tiempo. Porque los sueños no siempre se cumplen fácilmente: necesitan paciencia, sacrificios, confianza y personas que crean en ellos incluso cuando el camino parece difícil.</p>
+<p>Queremos que nuestra cafetería sea un refugio para los pequeños momentos de la vida: un lugar donde una taza de café acompañe una conversación, donde una sonrisa pueda alegrar un día difícil y donde cada persona encuentre un motivo para detenerse, respirar y disfrutar.</p>
+<p>Más que vender bebidas y alimentos, queremos compartir calidez, crear experiencias y formar parte de esos recuerdos que se quedan guardados en el corazón. Cada producto representa nuestra dedicación y cada detalle refleja el deseo de recibir a nuestros visitantes con respeto y cariño.</p>
+<p>Sabemos que todo comienzo tiene desafíos, pero también creemos que los sueños más valiosos son aquellos por los que vale la pena esforzarse. Esta cafetería representa nuestra ilusión de crecer, aprender y dejar una huella especial en quienes nos visitan.</p>
+<p>Hoy, DULCE AROMA NATURAL es el reflejo de una unión, de una inspiración compartida y de la esperanza de construir algo hermoso. Queremos conservar siempre aquello que nos dio origen: la emoción de comenzar, la alegría de compartir y el deseo de convertir cada visita en un recuerdo inolvidable.</p>
+<p><b>DULCE AROMA NATURAL: AROMA por Alexander, NATURAL por Noemí; dos esencias, una historia y un sueño que encuentra su lugar en cada taza.</b></p>
+</div></div><aside class="meaning"><h3>El significado de nuestro nombre</h3><strong>AROMA</strong><p>La esencia que representa a Alexander.</p><strong>NATURAL</strong><p>La inspiración que representa a Noemí.</p><p>Dos nombres unidos por un sueño y una pasión por compartir.</p></aside></div></section>
+<section id="productos"><div class="wrap"><div class="heading"><div class="eyebrow">Sabores para disfrutar</div><h2>Nuestros productos</h2><p>Opciones para comenzar el día, hacer una pausa o compartir un momento especial.</p></div><div class="filters"><button class="active" data-filter="Todos">Todos</button><button data-filter="Cafés">Cafés</button><button data-filter="Bebidas">Bebidas</button><button data-filter="Comida">Comida</button></div><div class="products"><article class="product" data-cat="Cafés"><div class="emoji">☕</div><div class="pbody"><small>Cafés</small><h3>Espresso</h3><p>Café intenso y aromático, preparado al momento.</p><b>$1,50</b></div></article><article class="product" data-cat="Cafés"><div class="emoji">☕</div><div class="pbody"><small>Cafés</small><h3>Americano</h3><p>Espresso acompañado de agua caliente.</p><b>$1,75</b></div></article><article class="product" data-cat="Cafés"><div class="emoji">☕</div><div class="pbody"><small>Cafés</small><h3>Cappuccino</h3><p>Espresso con leche vaporizada y espuma cremosa.</p><b>$2,25</b></div></article><article class="product" data-cat="Cafés"><div class="emoji">🥛</div><div class="pbody"><small>Cafés</small><h3>Latte</h3><p>Una mezcla delicada de espresso y leche.</p><b>$2,50</b></div></article><article class="product" data-cat="Cafés"><div class="emoji">🍫</div><div class="pbody"><small>Cafés</small><h3>Mocaccino</h3><p>Café, chocolate y leche en una combinación especial.</p><b>$2,75</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍫</div><div class="pbody"><small>Bebidas</small><h3>Chocolate caliente</h3><p>Una bebida reconfortante para cualquier momento.</p><b>$2,00</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍵</div><div class="pbody"><small>Bebidas</small><h3>Té de hierbas</h3><p>Infusión caliente y aromática.</p><b>$1,50</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍓</div><div class="pbody"><small>Bebidas</small><h3>Té frutal</h3><p>Una bebida con agradables notas frutales.</p><b>$1,75</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍊</div><div class="pbody"><small>Bebidas</small><h3>Jugo de naranja</h3><p>Jugo refrescante preparado con fruta.</p><b>$2,00</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🫐</div><div class="pbody"><small>Bebidas</small><h3>Jugo de mora</h3><p>Sabor frutal, fresco y delicioso.</p><b>$2,00</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍋</div><div class="pbody"><small>Bebidas</small><h3>Limonada</h3><p>Bebida cítrica y refrescante.</p><b>$1,75</b></div></article><article class="product" data-cat="Bebidas"><div class="emoji">🍓</div><div class="pbody"><small>Bebidas</small><h3>Batido de frutilla</h3><p>Batido cremoso con sabor a frutilla.</p><b>$2,50</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🍳</div><div class="pbody"><small>Comida</small><h3>Desayuno tradicional</h3><p>Una opción completa para comenzar el día.</p><b>$3,50</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🥐</div><div class="pbody"><small>Comida</small><h3>Desayuno ligero</h3><p>Pan, fruta y bebida para una mañana tranquila.</p><b>$3,00</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🥪</div><div class="pbody"><small>Comida</small><h3>Sándwich de pollo</h3><p>Pan suave con pollo y vegetales.</p><b>$3,25</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🥪</div><div class="pbody"><small>Comida</small><h3>Sándwich mixto</h3><p>Una combinación clásica de queso y jamón.</p><b>$2,75</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🍞</div><div class="pbody"><small>Comida</small><h3>Tostadas</h3><p>Pan tostado para acompañar tu bebida.</p><b>$1,75</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🥟</div><div class="pbody"><small>Comida</small><h3>Empanadas</h3><p>Masa dorada con un relleno delicioso.</p><b>$1,50</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🍰</div><div class="pbody"><small>Comida</small><h3>Porción de pastel</h3><p>Un toque dulce para acompañar el café.</p><b>$2,50</b></div></article><article class="product" data-cat="Comida"><div class="emoji">🍪</div><div class="pbody"><small>Comida</small><h3>Galletas artesanales</h3><p>Pequeños bocados para compartir.</p><b>$1,50</b></div></article></div></div></section>
+<section class="videos" id="videos"><div class="wrap"><div class="heading"><div class="eyebrow" style="color:#e5c17d">Conócenos un poco más</div><h2>Videos de DULCE AROMA NATURAL</h2><p>Momentos, productos y detalles para acercarte a nuestra propuesta.</p></div><div class="videogrid"><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0090.mp4" type="video/mp4"></video><p>Video 1 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0088.mp4" type="video/mp4"></video><p>Video 2 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0086.mp4" type="video/mp4"></video><p>Video 3 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0087.mp4" type="video/mp4"></video><p>Video 4 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0085.mp4" type="video/mp4"></video><p>Video 5 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0091.mp4" type="video/mp4"></video><p>Video 6 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0092.mp4" type="video/mp4"></video><p>Video 7 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0067.mp4" type="video/mp4"></video><p>Video 8 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0054.mp4" type="video/mp4"></video><p>Video 9 · DULCE AROMA NATURAL</p></article><article class="video"><video controls playsinline preload="metadata"><source src="assets/VID-20261230-WA0020.mp4" type="video/mp4"></video><p>Video 10 · DULCE AROMA NATURAL</p></article></div></div></section>
+<section class="features" id="experiencias"><div class="wrap"><div class="heading"><div class="eyebrow">Más que una cafetería</div><h2>Una experiencia para compartir</h2><p>Queremos que cada visita tenga un significado especial.</p></div><div class="featuregrid">
+<article class="feature"><h3>☕ Sabores con dedicación</h3><p>Una propuesta variada para acompañar tus mañanas, tardes y conversaciones.</p></article>
+<article class="feature"><h3>🤎 Un espacio acogedor</h3><p>Un ambiente pensado para hacer una pausa, encontrarse y disfrutar de la compañía.</p></article>
+<article class="feature"><h3>🌿 Atención cercana</h3><p>Valoramos los pequeños detalles y buscamos que cada visitante se sienta bien recibido.</p></article>
+<article class="feature"><h3>✨ Momentos especiales</h3><p>Un café puede convertirse en el comienzo de una conversación o un recuerdo bonito.</p></article>
+<article class="feature"><h3>🌄 Inspiración de Cayambe</h3><p>La identidad de nuestra marca recoge el encanto de nuestra tierra y su paisaje.</p></article>
+<article class="feature"><h3>💚 Compromiso con la calidad</h3><p>Trabajamos con dedicación para cuidar la presentación, el sabor y la experiencia.</p></article>
+</div></div></section>
+
+<section class="purpose" id="mision-vision">
+ <div class="wrap">
+  <div class="heading"><div class="eyebrow">Lo que nos mueve</div><h2>Nuestra misión y visión</h2>
+  <p>Una idea que nos inspira hoy y una meta que queremos construir con dedicación.</p></div>
+  <div class="purposegrid">
+   <article class="purposecard"><div class="eyebrow">Nuestra misión</div><h3>Compartir momentos especiales</h3>
+   <p>Ofrecer una experiencia de cafetería cálida y agradable, con una propuesta de bebidas y alimentos preparados con dedicación, atención cercana y cuidado en cada detalle. Queremos que cada persona encuentre un espacio para disfrutar, conversar y sentirse bienvenida.</p></article>
+   <article class="purposecard"><div class="eyebrow">Nuestra visión</div><h3>Crecer dejando buenos recuerdos</h3>
+   <p>Convertirnos en una cafetería reconocida por su identidad, calidez y compromiso con la experiencia de sus visitantes; crecer paso a paso, innovar en nuestra propuesta y mantener vivo el sueño que dio origen a DULCE AROMA NATURAL.</p></article>
+  </div>
+ </div>
+</section>
+<section id="valores">
+ <div class="wrap">
+  <div class="heading"><div class="eyebrow">Nuestra esencia</div><h2>Los valores que nos representan</h2>
+  <p>Son principios que queremos reflejar en nuestra manera de trabajar y de compartir con cada visitante.</p></div>
+  <div class="valuesgrid">
+   <article class="value"><div class="symbol">🤎</div><h3>Calidez</h3><p>Recibir a cada persona con amabilidad y respeto.</p></article>
+   <article class="value"><div class="symbol">🌿</div><h3>Autenticidad</h3><p>Conservar una identidad propia y cercana.</p></article>
+   <article class="value"><div class="symbol">☕</div><h3>Dedicación</h3><p>Cuidar la preparación y presentación de cada producto.</p></article>
+   <article class="value"><div class="symbol">✨</div><h3>Creatividad</h3><p>Buscar nuevas formas de sorprender y mejorar.</p></article>
+  </div>
+ </div>
+</section>
+<section class="features" id="experiencia-visita">
+ <div class="wrap">
+  <div class="heading"><div class="eyebrow">Cada detalle cuenta</div><h2>Así imaginamos tu visita</h2>
+  <p>Queremos que el tiempo que compartas con nosotros se sienta sencillo, agradable y especial.</p></div>
+  <div class="steps">
+   <article class="step"><b>1</b><h3>Elige tu momento</h3><p>Ven por un café en la mañana, una bebida por la tarde o algo rico para acompañar una conversación.</p></article>
+   <article class="step"><b>2</b><h3>Descubre nuestros sabores</h3><p>Explora las opciones de nuestra carta y encuentra una bebida o alimento que vaya contigo.</p></article>
+   <article class="step"><b>3</b><h3>Disfruta y comparte</h3><p>Haz una pausa, conversa, sonríe y convierte un momento cotidiano en un bonito recuerdo.</p></article>
+  </div>
+ </div>
+</section>
+<section class="quote">
+ <div class="eyebrow" style="color:#e5c17d">Una frase que nos inspira</div>
+ <blockquote>“A veces, los recuerdos más bonitos comienzan con una conversación sencilla y una taza de café.”</blockquote>
+ <p>DULCE AROMA NATURAL · Dos esencias, un sueño compartido.</p>
+</section>
+<section id="compromiso">
+ <div class="wrap">
+  <div class="heading"><div class="eyebrow">Nuestro compromiso</div><h2>Pequeños detalles, grandes momentos</h2>
+  <p>La experiencia que queremos brindar se construye con acciones sencillas y constantes.</p></div>
+  <div class="featuregrid">
+   <article class="feature"><h3>Calidad en cada detalle</h3><p>Prestar atención a los ingredientes, la preparación y la presentación de nuestra propuesta.</p></article>
+   <article class="feature"><h3>Escuchar a nuestros visitantes</h3><p>Tomar en cuenta sus comentarios, ideas y sugerencias para seguir mejorando.</p></article>
+   <article class="feature"><h3>Un ambiente agradable</h3><p>Promover un espacio ordenado, acogedor y apropiado para compartir.</p></article>
+   <article class="feature"><h3>Una identidad con raíces</h3><p>Inspirarnos en Cayambe y en el valor de crear una marca con una historia propia.</p></article>
+   <article class="feature"><h3>Aprender y mejorar</h3><p>Avanzar con responsabilidad, creatividad y disposición para hacer las cosas cada vez mejor.</p></article>
+   <article class="feature"><h3>Compartir con el corazón</h3><p>Recordar que detrás de cada pedido hay una persona y un momento que merece atención.</p></article>
+  </div>
+ </div>
+</section>
+<section id="faq"><div class="wrap"><div class="heading"><div class="eyebrow">Estamos para ayudarte</div><h2>Preguntas frecuentes</h2><p>Encuentra respuestas a algunas consultas sobre nuestra cafetería.</p></div><div class="faq"><details><summary>¿Dónde está ubicada DULCE AROMA NATURAL?</summary><p>Nuestra propuesta está inspirada en Cayambe, Ecuador. Agregaremos la dirección exacta cuando esté confirmada.</p></details><details><summary>¿Qué productos ofrecen?</summary><p>Ofrecemos café, bebidas calientes y frías, desayunos, bocaditos y opciones dulces.</p></details><details><summary>¿Los productos se preparan al momento?</summary><p>Cuidamos la frescura, la presentación y la calidad de cada pedido.</p></details><details><summary>¿Tienen bebidas frías?</summary><p>Sí, la carta contempla jugos, limonadas y otras bebidas refrescantes.</p></details><details><summary>¿Hay opciones para desayunar?</summary><p>Sí, incluimos alternativas de desayuno tradicional y ligero.</p></details><details><summary>¿Puedo visitar la cafetería con amigos?</summary><p>Claro, queremos ser un espacio cómodo para compartir y conversar.</p></details><details><summary>¿Es un lugar para estudiar?</summary><p>Buscamos ofrecer un ambiente tranquilo y acogedor para disfrutar de una pausa.</p></details><details><summary>¿Tienen postres?</summary><p>Puedes encontrar opciones dulces para acompañar tu bebida favorita.</p></details><details><summary>¿Hay opciones sin café?</summary><p>Sí, puedes elegir infusiones, chocolate, jugos y otras bebidas.</p></details><details><summary>¿Los precios están en dólares?</summary><p>Sí, los precios de referencia están expresados en dólares estadounidenses.</p></details><details><summary>¿Puedo consultar por un producto específico?</summary><p>Puedes escribirnos mediante los canales de contacto publicados.</p></details><details><summary>¿Se pueden realizar pedidos para llevar?</summary><p>Consulta la disponibilidad y coordinación mediante nuestros canales de contacto.</p></details><details><summary>¿Aceptan reservas?</summary><p>La disponibilidad de reservas debe confirmarse directamente con el establecimiento.</p></details><details><summary>¿Puedo sugerir un nuevo producto?</summary><p>Sí, tus comentarios nos ayudan a mejorar nuestra propuesta.</p></details><details><summary>¿Tienen promociones?</summary><p>Las promociones se comunicarán en nuestros canales oficiales cuando estén disponibles.</p></details><details><summary>¿Cómo puedo conocer las novedades?</summary><p>Síguenos en nuestras redes sociales para conocer nuevos productos y publicaciones.</p></details><details><summary>¿Puedo celebrar una ocasión especial?</summary><p>Puedes consultarnos para conocer las opciones disponibles.</p></details><details><summary>¿Qué significa el nombre DULCE AROMA NATURAL?</summary><p>AROMA representa a Alexander y NATURAL representa a Noemí: dos esencias que forman parte del origen de este sueño.</p></details><details><summary>¿Qué inspira la cafetería?</summary><p>Nos inspira crear momentos agradables, compartir sabores y convertir una visita en un recuerdo especial.</p></details><details><summary>¿Cómo puedo enviar una opinión?</summary><p>Puedes comunicarte por nuestras redes sociales y compartir tu experiencia.</p></details></div></div></section>
+<section class="contact" id="contacto"><div class="contactbox"><div class="eyebrow">Conversemos</div><h2>Nos encantará saber de ti</h2><p>Síguenos en nuestras redes sociales para conocer novedades, productos y momentos de DULCE AROMA NATURAL.</p><div class="socials"><a href="https://www.tiktok.com/@noe_minga" target="_blank" rel="noopener">TikTok · @noe_minga</a><a href="https://www.tiktok.com/@alexa_nder.p" target="_blank" rel="noopener">TikTok · @alexa_nder.p</a></div><p>Cayambe · Ecuador</p></div></section>
+</main><footer>© 2026 <strong>DULCE AROMA NATURAL</strong> · Más que café, ofrecemos experiencias que conectan personas y crean recuerdos.</footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.querySelectorAll('.filters button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');
+ document.querySelectorAll('.product').forEach(card=>card.style.display=(btn.dataset.filter==='Todos'||card.dataset.cat===btn.dataset.filter)?'':'none');
+}));
+</script></body></html>
